@@ -11,6 +11,7 @@ I'm a semi-senior university student, I'm also a junior Front-End Web Developer,
 
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
 
+<!--
 ## 🌸 GitHub Stats & Trophies
 <p align="center">
   <a href="https://github.com/MalakMAmer">
@@ -24,7 +25,7 @@ I'm a semi-senior university student, I'm also a junior Front-End Web Developer,
 <p align="center">
   <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=MalakMAmer&theme=radical&radius=10" alt="MalakMAmer's Activity Graph" />
 </p>
-
+-->
 
 ## 🌸 Languages & Tools
 
@@ -117,6 +118,7 @@ I'm a semi-senior university student, I'm also a junior Front-End Web Developer,
 ## 🌸 Connect with Me
 <p align="left"> <a href="https://www.linkedin.com/in/malak-magdy-m-amr/" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Malak Magdy Ahmed's LinkedIn"/></a> <a href="https://x.com/malakmmamer" target="_blank"><img align="center" src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white&color=FF00FF" alt="Malak Magdy Ahmed's Twitter"/></a></p>
 
+<!--
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
@@ -126,5 +128,5 @@ I'm a semi-senior university student, I'm also a junior Front-End Web Developer,
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Bottom Line" width="100%" />
 </div>
-
+-->
 
