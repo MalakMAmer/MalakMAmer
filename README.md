@@ -1,31 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Malak%20Magdy%20Ahmed&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Software%20engineer%2F%20Full%20stack%20web%20developer&descSize=18&descAlignY=55&textBg=false"/>
-
-<!-- <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=MalakMAmer">
-    <img src="https://komarev.com/ghpvc/?username=MalakMAmer&label=Profile%20views&color=00FFFF&style=flat-square" alt="MalakMAmer's profile views" />
-  </a>
-</p> -->
-
 # Hello! 🌸ʚ ᧔ෆ᧓ ɞ
+<img src="./vixx-ken.gif" 
+     alt="Loading animation" 
+     width="200" 
+     height="200">
 I'm a semi-senior university student, I'm also a junior Front-End Web Developer, aspiring to become a Full-Stack Web Developer. I'm passionate about learning new technologies and building efficient real-world websites and applications.
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
-
-<!--
-## 🌸 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/MalakMAmer">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MalakMAmer&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="MalakMAmer's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=MalakMAmer&theme=radical&hide_border=true&cache_seconds=86400" alt="MalakMAmer's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=MalakMAmer&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Malak Magdy Ahmed's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=MalakMAmer&theme=radical&radius=10" alt="MalakMAmer's Activity Graph" />
-</p>
--->
 
 ## 🌸 Languages & Tools
 
