@@ -1,7 +1,11 @@
-# Hello! 🌸ʚ ᧔ෆ᧓ ɞ
-<img src="./vixx-ken.gif" alt="Animation" width="300" height="200"> <br />
-I'm a semi-senior university student, I'm also a junior Front-End Web Developer, aspiring to become a Full-Stack Web Developer. I'm passionate about learning new technologies and building efficient real-world websites and applications.
 
+# Hello! 🌸ʚ ᧔ෆ᧓ ɞ
+<p align="center"><img src="./vixx-ken.gif" alt="Animation" width="60%" height="400"></p>
+<br />
+
+**I'm a senior university student, I'm also a junior Front-End Web Developer, aspiring to become a Full-Stack Web Developer. I'm passionate about learning new technologies and building efficient real-world websites and applications.**
+
+<br />
 
 ## 🌸 Languages & Tools
 <p align="center">
@@ -52,5 +56,6 @@ I'm a semi-senior university student, I'm also a junior Front-End Web Developer,
 ## 🌸 Connect with Me
 <p align="left"> <a href="https://www.linkedin.com/in/malak-magdy-m-amr/" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Malak Magdy Ahmed's LinkedIn"/></a> <a href="https://x.com/malakmmamer" target="_blank"><img align="center" src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white&color=FF00FF" alt="Malak Magdy Ahmed's Twitter"/></a></p>
 
+<p align="center"><img src="./гифтоматмб-divider.gif" alt="Animation" width="70%" height="100"></p>
 
 
